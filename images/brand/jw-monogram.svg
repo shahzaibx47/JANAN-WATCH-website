@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Janan Watch JW monogram">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4dfa8"/><stop offset="0.5" stop-color="#d3ac65"/><stop offset="1" stop-color="#9b7737"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 20 L60 96 L106 20" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#f2f0eb">J</text>
+  <text x="86" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#f2f0eb">W</text>
+  <path d="M43 104 H77" stroke="#d3ac65" stroke-width="2"/>
+  <circle cx="60" cy="104" r="3" fill="#d3ac65"/>
+</svg>

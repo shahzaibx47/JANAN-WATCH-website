@@ -6,8 +6,8 @@
 window.JANAN_DB = {
   "settings": {
     "storeName": "Janan Watch",
-    "logo": "/images/brand/mark.webp",
-    "tagline": "Time in Style",
+    "logo": "/images/brand/jw-monogram.svg",
+    "tagline": "✧ 𝐖𝐄𝐀𝐑 𝐘𝐎𝐔𝐑 𝐓𝐈𝐌𝐄. 𝐃𝐄𝐅𝐈𝐍𝐄 𝐘𝐎𝐔𝐑 𝐒𝐓𝐘𝐋𝐄.",
     "description": "A premium watch boutique curating refined timepieces for people who treat style as a statement. Carefully selected designs, honest prices and dependable service across Pakistan.",
     "whatsappNumber": "923001234567",
     "email": "hello@jananwatch.pk",
@@ -120,6 +120,22 @@ window.JANAN_DB = {
       "description": "Refined proportions with warm metals and graceful details.",
       "image": "/images/watches/luna-gold.webp",
       "order": 6
+    },
+    {
+      "id": "cat_mens",
+      "slug": "men",
+      "name": "Men",
+      "description": "Confident watches designed for men, from understated classics to statement pieces.",
+      "image": "/images/watches/royal-blue.webp",
+      "order": 7
+    },
+    {
+      "id": "cat_couple",
+      "slug": "couple",
+      "name": "Couple",
+      "description": "Matching and complementary watches for two people.",
+      "image": "/images/watches/elegant-green.webp",
+      "order": 8
     }
   ],
   "products": [

@@ -369,7 +369,13 @@
       });
     }
     var cats = listParam(params, "category");
-    if (cats.length) items = items.filter(function (p) { return cats.indexOf(p.categorySlug) !== -1; });
+    if (cats.length) items = items.filter(function (p) {
+      if (cats.indexOf(p.categorySlug) !== -1) return true;
+      if (cats.indexOf("men") !== -1 && String(p.specs.gender || "").toLowerCase() === "men") return true;
+      if (cats.indexOf("women") !== -1 && String(p.specs.gender || "").toLowerCase() === "women") return true;
+      if (cats.indexOf("couple") !== -1) return true;
+      return false;
+    });
 
     var priceKey = params.get("price");
     if (priceKey && PRICE_RANGES[priceKey]) {
